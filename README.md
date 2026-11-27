@@ -224,7 +224,7 @@ p.note { display: none; }
 <h2><span class="yellow">大学敷地内には、至る所にお花が咲いてます</span></h2>
 <a href="20261127_00024.jpeg" target="_blank"><img src="20261127_00024.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">コンロンカ属、あかね化のお花。黄色いのがお花です</span></h2>
+<h2><span class="yellow">コンロンカ属、あかね科のお花。黄色いのがお花です</span></h2>
 <a href="20261127_00025.jpeg" target="_blank"><img src="20261127_00025.jpeg" alt="サンプル画像" class="responsive-media"></a>
 <a href="20261127_00026.jpeg" target="_blank"><img src="20261127_00026.jpeg" alt="サンプル画像" class="responsive-media"></a>
 <a href="20261127_00027.jpeg" target="_blank"><img src="20261127_00027.jpeg" alt="サンプル画像" class="responsive-media"></a>
